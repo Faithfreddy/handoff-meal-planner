@@ -1,0 +1,4 @@
+sentry-sdk==3.1.0
+openai>=1.30
+# local model server (optional if using a hosted OpenAI-compatible endpoint)
+llama-cpp-python>=0.3
