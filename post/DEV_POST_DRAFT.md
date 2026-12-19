@@ -75,7 +75,7 @@ One setup note: with no `SENTRY_DSN` set, the app captures envelopes
 locally so I could verify span emission offline before wiring up Sentry.
 Setting the DSN switches the same code live — no other changes.
 
-[PLACEHOLDER: screenshot — Explore → Agents, Conversations list with v1/v2 runs]
+![Sentry Explore → Agents, Conversations list with v1/v2 runs](screenshots/conversations.png)
 
 ## What the Traces Showed
 
@@ -122,7 +122,7 @@ handoff — a lossy, free-text compression of exactly the fact that
 couldn't afford to be lost. Without the handoff span carrying its
 payload, I'd have been guessing which agent to blame.
 
-[PLACEHOLDER: screenshot — v1 trace waterfall with handoff span open]
+![v1 trace waterfall in Sentry, gen_ai.handoff span open](screenshots/v1-waterfall.png)
 
 ### 3. How I fixed it
 
@@ -149,14 +149,17 @@ which now correctly lands on Edamame and Rice Bowl. The fix costs
 about **+191 tokens per run** (+22%). The traces let me price the
 safety fix exactly; it's cheap insurance.
 
-[PLACEHOLDER: screenshot — v2 trace, handoff payload + tool arguments]
+![v2 trace in Sentry, handoff span open](screenshots/v2-trace.png)
 
 ## Traces and Screenshots
 
-[PLACEHOLDER: Sentry screenshots — Conversations list, v1 waterfall,
-handoff span detail, tool span arguments, v2 waterfall, Models/Tools
-dashboard. Captured after DSN is configured; offline span proof in
-runs/captured_envelopes.jsonl via span_proof.py.]
+The screenshots above are from live runs sent to Sentry (project
+`handoff-meal-planner`, Explore → Agents → Conversations). The v1 sesame
+run is conversation `conv_07c610dcdb87` (663 tokens; handoff Notes only
+"Sparkling water and fruit for after"; tool excluded tree_nut, dairy, egg,
+soy and gluten — not sesame). The v2 run of the same request is
+`conv_9810d9fdc5dd` (930 tokens; `"allergies": ["sesame"]` in the handoff
+and the tool arguments; safe pick, Edamame and Rice Bowl).
 
 ## Bonus
 
