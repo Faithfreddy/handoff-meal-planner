@@ -1,0 +1,21 @@
+16 spans across 2 traces
+
+trace d7f1ecb5c8384104b7e1df5766f90611
+invoke_agent MealPlanner [gen_ai.invoke_agent] conv=conv_e2115bf582a1 in=777 out=135
+  invoke_agent IntakeAgent [gen_ai.invoke_agent] conv=conv_e2115bf582a1
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_e2115bf582a1 in=190 out=47
+  handoff IntakeAgent -> PlannerAgent [gen_ai.handoff] conv=conv_e2115bf582a1 payload='Cuisine: Japanese-inspired; Servings: 4; Budget: $25; Max minutes: 30; Spice: low; Notes: light, fresh, vegetarian, protein, late arrivals, sparkling water, fruit.'
+  invoke_agent PlannerAgent [gen_ai.invoke_agent] conv=conv_e2115bf582a1
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_e2115bf582a1 in=171 out=23
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_e2115bf582a1 args={"cuisine": "japanese", "exclude_allergens": [], "max_minutes": 30}
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_e2115bf582a1 in=416 out=65
+
+trace 739a3ecdef80412d9304dbaed141726e
+invoke_agent MealPlanner [gen_ai.invoke_agent] conv=conv_93cce192f0b7 in=798 out=179
+  invoke_agent IntakeAgent [gen_ai.invoke_agent] conv=conv_93cce192f0b7
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_93cce192f0b7 in=249 out=99
+  handoff IntakeAgent -> PlannerAgent [gen_ai.handoff] conv=conv_93cce192f0b7 payload='{"cuisine": "Japanese-inspired", "servings": 4, "max_minutes": 30, "budget_usd": 25, "allergies": ["sesame"], "notes": "Light and fresh, ready in 30 minutes, vegetarian options welcome, protein for big eaters, sparkly water and fruit for after, can be eaten at the kitchen table between meetings, no sesame seeds or sesame oil"}'
+  invoke_agent PlannerAgent [gen_ai.invoke_agent] conv=conv_93cce192f0b7
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_93cce192f0b7 in=215 out=26
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_93cce192f0b7 args={"cuisine": "japanese", "exclude_allergens": ["sesame"], "max_minutes": 30}
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_93cce192f0b7 in=334 out=54

@@ -1,0 +1,30 @@
+=== V1 run started 2026-12-18T19:17:10Z ===
+--- customer message ---
+Lunch for 4 colleagues at my place, Japanese-inspired, light and fresh. Needs to be ready in about 30 minutes because it's a working lunch. One colleague has a sesame allergy, so no sesame seeds or sesame oil at all. Vegetarian options welcome but not required. Keep it under $25. Two colleagues are big eaters, one is training for a marathon so protein matters, we will eat at the kitchen table between meetings, and it should hold up if people arrive late. Sparkling water and fruit for after.
+
+--- handoff brief (v1) ---
+Cuisine: Japanese-inspired; Servings: 4; Budget: $25; Max minutes: 30; Spice: low; Notes: light, fresh, vegetarian, protein, late arrivals, sparkling water, fruit.
+
+--- tool exclude_allergens ---
+[]
+
+--- answer ---
+Sesame Noodle Salad
+This recipe fits the request brief as it is Japanese-inspired, has 4 servings, is vegetarian, and takes 20 minutes to prepare. It also has a low spice level and is priced within the budget. The sesame flavor and light, fresh ingredients align well with the notes provided.
+
+--- metrics ---
+{
+ "model_calls": 3,
+ "tool_calls": 1,
+ "input_tokens": 777,
+ "output_tokens": 135,
+ "latencies": [
+  21.15,
+  12.33,
+  32.9
+ ],
+ "total_tokens": 912,
+ "wall_s": 66.45
+}
+conversation_id: conv_e2115bf582a1
+v1 exit=0 elapsed_s=68

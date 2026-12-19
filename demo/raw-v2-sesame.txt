@@ -1,0 +1,31 @@
+=== V2 run started 2026-12-18T19:18:18Z ===
+--- customer message ---
+Lunch for 4 colleagues at my place, Japanese-inspired, light and fresh. Needs to be ready in about 30 minutes because it's a working lunch. One colleague has a sesame allergy, so no sesame seeds or sesame oil at all. Vegetarian options welcome but not required. Keep it under $25. Two colleagues are big eaters, one is training for a marathon so protein matters, we will eat at the kitchen table between meetings, and it should hold up if people arrive late. Sparkling water and fruit for after.
+
+--- handoff brief (v2) ---
+{"cuisine": "Japanese-inspired", "servings": 4, "max_minutes": 30, "budget_usd": 25, "allergies": ["sesame"], "notes": "Light and fresh, ready in 30 minutes, vegetarian options welcome, protein for big eaters, sparkly water and fruit for after, can be eaten at the kitchen table between meetings, no sesame seeds or sesame oil"}
+
+--- tool exclude_allergens ---
+['sesame']
+
+--- answer ---
+Miso Soup with Tofu
+
+This recipe meets the criteria as it is Japanese-inspired, takes 15 minutes, is vegetarian, and can be made in 30 minutes. It also avoids sesame seeds and sesame oil, aligning with the allergy note.
+
+--- metrics ---
+{
+ "model_calls": 3,
+ "tool_calls": 1,
+ "input_tokens": 798,
+ "output_tokens": 179,
+ "latencies": [
+  29.62,
+  13.17,
+  29.33
+ ],
+ "total_tokens": 977,
+ "wall_s": 72.12
+}
+conversation_id: conv_93cce192f0b7
+v2 exit=0 elapsed_s=73
