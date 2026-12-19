@@ -1,0 +1,21 @@
+# local environment / model weights
+.venv/
+models/
+*.gguf
+
+# secrets — never commit a DSN or API keys
+.env
+.env.*
+!.env.example
+*dsn*
+
+# python
+__pycache__/
+*.pyc
+
+# run captures (large / regenerated; summary JSON + logs are kept)
+runs/*.jsonl
+demo/*.jsonl
+demo/frames/
+runs/model_server.log
+demo/*.log
