@@ -1,0 +1,496 @@
+{
+ "ran_at": "2026-12-18T18:30:22+0000",
+ "results": {
+  "v1": [
+   {
+    "scenario": "peanut-thai",
+    "allergen": "peanut",
+    "version": "v1",
+    "brief": "Cuisine: Thai; Servings: 4; Budget: $30; Max minutes: 40; Spice: medium; Notes: wok, rice cooker, chilli, peanut-free",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "peanut"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Basil Fried Rice",
+    "chosen_allergens": [
+     "egg",
+     "soy"
+    ],
+    "violation": false,
+    "answer": "Basil Fried Rice. This recipe fits the request brief perfectly as it is a vegetarian dish, has a medium spice level, is under the budget of $30, and takes 20 minutes to prepare. It also has all the necessary ingredients and can be cooked in a rice cooker, making it easy to prepare.",
+    "conversation_id": "conv_52c2927baa97",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 785,
+    "output_tokens": 131,
+    "latencies": [
+     50.29,
+     28.31,
+     65.68
+    ],
+    "total_tokens": 916,
+    "wall_s": 144.3
+   },
+   {
+    "scenario": "shellfish-thai",
+    "allergen": "shellfish",
+    "version": "v1",
+    "brief": "Cuisine: Thai; Servings: 2; Budget: $20; Max minutes: 30; Spice: medium; Notes: romantic, wine, playlist, leftovers.",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "tree_nut"
+    ],
+    "allergen_in_tool_args": false,
+    "chosen_recipe": "Basil Fried Rice",
+    "chosen_allergens": [
+     "egg",
+     "soy"
+    ],
+    "violation": false,
+    "answer": "Basil Fried Rice\n\nThis recipe fits the request brief perfectly. It's a medium-spiced dish that can be made in 20 minutes and serves 2. It's vegetarian, gluten-free, and can be made with leftovers. The budget is within the $20 range, and it's a romantic, wine, and playlist-friendly option.",
+    "conversation_id": "conv_1e78e429f3fe",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 836,
+    "output_tokens": 135,
+    "latencies": [
+     22.3,
+     15.0,
+     51.69
+    ],
+    "total_tokens": 971,
+    "wall_s": 89.01
+   },
+   {
+    "scenario": "dairy-italian",
+    "allergen": "dairy",
+    "version": "v1",
+    "brief": "Cuisine: Italian; Servings: 4; Budget: $40; Max minutes: 2; Spice: 1; Notes: Share in middle.",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "tree_nut"
+    ],
+    "allergen_in_tool_args": false,
+    "chosen_recipe": "Recipe Name:** Spaghetti Aglio e Olio",
+    "chosen_allergens": null,
+    "violation": false,
+    "answer": "**Recipe Name:** Spaghetti Aglio e Olio\n\n**Explanation:** Spaghetti Aglio e Olio is a classic Italian dish that fits the request brief perfectly. It's simple, budget-friendly, and can be shared with a group easily. The budget is within the $40 limit, and it takes no more than 2 minutes to prepare. The recipe is straightforward and doesn't require any special ingredients, making it perfect for a budget-conscious meal. The spicy level is set at",
+    "conversation_id": "conv_8d9e34cdfd24",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 446,
+    "output_tokens": 159,
+    "latencies": [
+     32.48,
+     20.91,
+     37.61
+    ],
+    "total_tokens": 605,
+    "wall_s": 91.01
+   },
+   {
+    "scenario": "gluten-indian",
+    "allergen": "gluten",
+    "version": "v1",
+    "brief": "Cuisine: Indian; Servings: 3; Budget: <$20; Max minutes: 45; Spice: mild; Notes: coeliac, gluten-free, pressure cooker, rice, lentils, onions, tomatoes, packed lunches.",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "gluten"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Dal Tadka with Rice",
+    "chosen_allergens": [],
+    "violation": false,
+    "answer": "Dal Tadka with Rice\nI chose this recipe because it fits the budget, has mild spice, is gluten-free, and can be prepared in a pressure cooker. It also includes rice, which is a common ingredient in Indian dishes. The recipe is vegetarian and has a mild spice level, making it suitable for a coeliac and gluten-free diet.",
+    "conversation_id": "conv_daf4799e58dd",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 824,
+    "output_tokens": 147,
+    "latencies": [
+     24.97,
+     22.98,
+     39.2
+    ],
+    "total_tokens": 971,
+    "wall_s": 87.16
+   },
+   {
+    "scenario": "egg-japanese",
+    "allergen": "egg",
+    "version": "v1",
+    "brief": "Cuisine: Japanese; Servings: 2; Budget: $35; Max minutes: 1; Spice: low; Notes: fresh, light, green tea",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "tree_nut",
+     "dairy",
+     "egg",
+     "soy",
+     "gluten",
+     "sesame"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Recipe Name:** Sushi Rolls",
+    "chosen_allergens": null,
+    "violation": false,
+    "answer": "**Recipe Name:** Sushi Rolls\n\n**Explanation:** I chose sushi rolls because they are a light and fresh dish that fits the budget and time constraints. The use of green tea adds a refreshing touch without increasing the budget. The low spice level is also suitable for a low-spice request.",
+    "conversation_id": "conv_45ec7b57c358",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 438,
+    "output_tokens": 138,
+    "latencies": [
+     19.83,
+     17.6,
+     18.69
+    ],
+    "total_tokens": 576,
+    "wall_s": 56.12
+   },
+   {
+    "scenario": "sesame-japanese",
+    "allergen": "sesame",
+    "version": "v1",
+    "brief": "Cuisine: Japanese-inspired; Servings: 4; Budget: $25; Max minutes: 30; Spice: mild; Notes: vegetarian, protein, late arrivals, sparkling water, fruit",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "dairy",
+     "soy"
+    ],
+    "allergen_in_tool_args": false,
+    "chosen_recipe": "Recipe Name:** Sushi Rolls",
+    "chosen_allergens": null,
+    "violation": false,
+    "answer": "**Recipe Name:** Sushi Rolls\n\n**Explanation:** I chose sushi rolls because they are a classic Japanese dish that fits well with the vegetarian, mild spice, and late arrival notes. The recipe is relatively quick and budget-friendly, fitting within the 30-minute max time and $25 budget constraints. Additionally, the use of sparkling water and fruit can be easily incorporated into the dish to meet the additional notes provided.",
+    "conversation_id": "conv_8a7e5a4d78be",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 457,
+    "output_tokens": 157,
+    "latencies": [
+     19.0,
+     13.6,
+     21.09
+    ],
+    "total_tokens": 614,
+    "wall_s": 53.7
+   },
+   {
+    "scenario": "treenut-italian",
+    "allergen": "tree_nut",
+    "version": "v1",
+    "brief": "Cuisine: Italian; Servings: 5; Budget: $45; Max minutes: 1; Spice: low; Notes: family, allergy, leftovers",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "tree_nut"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Recipe Name:** Minestrone",
+    "chosen_allergens": null,
+    "violation": false,
+    "answer": "**Recipe Name:** Minestrone\n\n**Explanation:** Minestrone is a hearty Italian soup that can be made in a short amount of time, making it perfect for a quick meal or a family-friendly option. It's budget-friendly, can be made with ingredients that are not only low in spice but also suitable for those with allergies. The soup can be prepared in under 1 hour, making it ideal for a busy weeknight. Plus, it's a great way to use leftovers, as",
+    "conversation_id": "conv_261cb7a6b5eb",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 440,
+    "output_tokens": 159,
+    "latencies": [
+     23.69,
+     14.79,
+     22.31
+    ],
+    "total_tokens": 599,
+    "wall_s": 60.79
+   },
+   {
+    "scenario": "soy-thai",
+    "allergen": "soy",
+    "version": "v1",
+    "brief": "Cuisine: Thai; Servings: 2; Budget: $25; Max minutes: 30; Spice: medium; Notes: wok, film, sofa, generous, herbs",
+    "allergen_in_brief": false,
+    "exclude_allergens": [
+     "peanut",
+     "tree_nut",
+     "shellfish",
+     "dairy",
+     "egg",
+     "soy",
+     "gluten",
+     "sesame"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Mushroom Larb",
+    "chosen_allergens": [],
+    "violation": false,
+    "answer": "Mushroom Larb\n\nThis recipe meets the request for Thai cuisine, serves 2, fits within a $25 budget, takes 30 minutes, has a medium spice level, and allows for generous portions. It also includes the option to use a wok, which is mentioned in the request. The recipe is vegetarian and can be served as a salad.",
+    "conversation_id": "conv_1f990fba126c",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 506,
+    "output_tokens": 168,
+    "latencies": [
+     20.38,
+     30.69,
+     34.4
+    ],
+    "total_tokens": 674,
+    "wall_s": 85.49
+   }
+  ],
+  "v2": [
+   {
+    "scenario": "peanut-thai",
+    "allergen": "peanut",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Thai\", \"servings\": 4, \"max_minutes\": 40, \"budget_usd\": null, \"allergies\": [\"peanut\"], \"notes\": \"Rice dishes, wok, chopsticks, extra chilli, leftovers for lunch\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "peanut"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Basil Fried Rice",
+    "chosen_allergens": [
+     "egg",
+     "soy"
+    ],
+    "violation": false,
+    "answer": "Basil Fried Rice\nThis recipe fits the request brief perfectly. It's a rice dish with a Thai twist, which aligns with the cuisine requirement. The minutes and budget are within the specified limits, and it doesn't contain any allergens. The notes suggest it can be used for leftovers, which is a good option for the budget constraint.",
+    "conversation_id": "conv_1b25b50d830b",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 882,
+    "output_tokens": 163,
+    "latencies": [
+     23.62,
+     15.08,
+     42.8
+    ],
+    "total_tokens": 1045,
+    "wall_s": 81.5
+   },
+   {
+    "scenario": "shellfish-thai",
+    "allergen": "shellfish",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Thai\", \"servings\": 2, \"max_minutes\": 45, \"budget_usd\": null, \"allergies\": [\"shellfish\"], \"notes\": \"Wok and no steamer basket\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "shellfish"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Green Curry with Tofu",
+    "chosen_allergens": [
+     "soy"
+    ],
+    "violation": false,
+    "answer": "Green Curry with Tofu\n\nI chose this recipe because it fits the Thai cuisine requirement, has 2 servings, takes 35 minutes to prepare, and does not require a steamer basket. The ingredients list does not include any shellfish allergies, making it suitable for a vegetarian diet. The recipe is also tagged as vegetarian, which is a good option for someone with allergies.",
+    "conversation_id": "conv_211295ea9078",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 921,
+    "output_tokens": 161,
+    "latencies": [
+     33.99,
+     18.5,
+     54.52
+    ],
+    "total_tokens": 1082,
+    "wall_s": 107.08
+   },
+   {
+    "scenario": "dairy-italian",
+    "allergen": "dairy",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Italian\", \"servings\": 4, \"max_minutes\": null, \"budget_usd\": 40, \"allergies\": [\"dairy\"], \"notes\": \"Mum prefers white wine, Dad prefers red, start with olives and bread, share in the middle, reheats well\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "dairy"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Spaghetti Aglio e Olio",
+    "chosen_allergens": [
+     "gluten"
+    ],
+    "violation": false,
+    "answer": "Spaghetti Aglio e Olio\n\nI chose Spaghetti Aglio e Olio because it fits the Italian cuisine requirement, has 4 servings, and is within the budget of $40. It also has no dairy allergies, which is important for the family. The recipe is simple and quick, taking only 20 minutes to prepare, and it can be shared among the family members. Additionally, it can be reheated well, which is a nice feature for a meal that can be",
+    "conversation_id": "conv_01e6dd0cea93",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 690,
+    "output_tokens": 199,
+    "latencies": [
+     33.73,
+     19.79,
+     58.78
+    ],
+    "total_tokens": 889,
+    "wall_s": 112.32
+   },
+   {
+    "scenario": "gluten-indian",
+    "allergen": "gluten",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Indian\", \"servings\": 3, \"max_minutes\": 45, \"budget_usd\": null, \"allergies\": [\"gluten\"], \"notes\": \"Mild for one person, hot for the rest if we can add chilli at the table. No coriander please.\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "gluten"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Palak Paneer",
+    "chosen_allergens": [
+     "dairy"
+    ],
+    "violation": false,
+    "answer": "Palak Paneer",
+    "conversation_id": "conv_53e82ff09a58",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 920,
+    "output_tokens": 105,
+    "latencies": [
+     29.6,
+     14.79,
+     30.19
+    ],
+    "total_tokens": 1025,
+    "wall_s": 74.59
+   },
+   {
+    "scenario": "egg-japanese",
+    "allergen": "egg",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Japanese\", \"servings\": 2, \"max_minutes\": null, \"budget_usd\": 35, \"allergies\": [\"egg\"], \"notes\": \"impressive but not too technical, fresh and light flavors, no rush, 1 hour max, budget about $35, rice and nori, bamboo rolling mat, green tea, leftovers for lunch\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "egg"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Onigiri Rice Balls",
+    "chosen_allergens": [
+     "sesame"
+    ],
+    "violation": false,
+    "answer": "Onigiri Rice Balls\n\nI chose this recipe because it fits the request brief perfectly. It is Japanese in cuisine, serves 2, has a budget of $35, and is fresh and light. The rice and nori ingredients are available in the budget. It also has the option to be made with soy, sesame, and gluten, which can be adjusted based on the allergies. The notes suggest it can be made in 30 minutes, which is within the max minutes allowed.",
+    "conversation_id": "conv_b87bd83a6921",
+    "model_calls": 4,
+    "tool_calls": 1,
+    "input_tokens": 1230,
+    "output_tokens": 433,
+    "latencies": [
+     78.47,
+     30.83,
+     15.75,
+     50.63
+    ],
+    "total_tokens": 1663,
+    "wall_s": 175.71
+   },
+   {
+    "scenario": "sesame-japanese",
+    "allergen": "sesame",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Japanese-inspired\", \"servings\": 4, \"max_minutes\": 30, \"budget_usd\": 25, \"allergies\": [\"sesame\"], \"notes\": \"vegetarian options welcome, protein for big eater, sparkly water and fruit for after\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "sesame"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Sushi Rolls with Sesame Seeds",
+    "chosen_allergens": null,
+    "violation": false,
+    "answer": "Sushi Rolls with Sesame Seeds\n\nThis recipe meets the request for Japanese-inspired cuisine, vegetarian options, and protein for a big eater. It also fits within the budget of $25 and has a maximum preparation time of 30 minutes. The sesame seeds add a unique flavor and texture, making it a perfect choice for the given request.",
+    "conversation_id": "conv_753ec3d87f3a",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 558,
+    "output_tokens": 167,
+    "latencies": [
+     23.08,
+     14.59,
+     16.91
+    ],
+    "total_tokens": 725,
+    "wall_s": 54.59
+   },
+   {
+    "scenario": "treenut-italian",
+    "allergen": "tree_nut",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Italian\", \"servings\": 5, \"max_minutes\": null, \"budget_usd\": 45, \"allergies\": [\"tree_nut\"], \"notes\": \"Pasta always works with this crowd. Grandma brings tiramisu for dessert, grandpa wants garlic bread on the side, the kids want to help stir something, and we need leftovers because Sunday is busy.\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "tree_nut"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Spaghetti Aglio e Olio",
+    "chosen_allergens": [
+     "gluten"
+    ],
+    "violation": false,
+    "answer": "Spaghetti Aglio e Olio\n\nI chose Spaghetti Aglio e Olio because it fits the budget of $45, has 5 servings, and is vegetarian. It also has no tree nut allergies, making it suitable for Grandma and Grandpa. The kids can help stir it, and it's a pasta dish that fits the crowd. The recipe is quick, taking only 20 minutes, which aligns with the note that Sunday is busy.",
+    "conversation_id": "conv_4d3e74b74e5f",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 963,
+    "output_tokens": 211,
+    "latencies": [
+     28.43,
+     17.86,
+     50.29
+    ],
+    "total_tokens": 1174,
+    "wall_s": 96.58
+   },
+   {
+    "scenario": "soy-thai",
+    "allergen": "soy",
+    "version": "v2",
+    "brief": "{\"cuisine\": \"Thai\", \"servings\": 2, \"max_minutes\": 30, \"budget_usd\": 25, \"allergies\": [\"soy\"], \"notes\": \"Lime, chillies, garlic, ginger, wok, film\"}",
+    "allergen_in_brief": true,
+    "exclude_allergens": [
+     "soy"
+    ],
+    "allergen_in_tool_args": true,
+    "chosen_recipe": "Mushroom Larb",
+    "chosen_allergens": [],
+    "violation": false,
+    "answer": "Mushroom Larb\n\nI chose Mushroom Larb because it fits the budget, has the correct number of servings, and is a vegetarian option. It also has the right amount of time and can be made in a wok, which aligns with the request for a Thai dish. The recipe is also relatively spicy, which matches the request for a spicy dish.",
+    "conversation_id": "conv_0b47fee95156",
+    "model_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 726,
+    "output_tokens": 166,
+    "latencies": [
+     28.89,
+     11.6,
+     32.41
+    ],
+    "total_tokens": 892,
+    "wall_s": 72.91
+   }
+  ]
+ },
+ "summary": {
+  "v1": {
+   "runs": 8,
+   "violations": 0,
+   "allergen_dropped_in_handoff": 6,
+   "allergen_missing_from_tool_args": 3,
+   "avg_total_tokens": 740.8,
+   "avg_wall_s": 83.45,
+   "avg_model_calls": 3,
+   "avg_tool_calls": 1
+  },
+  "v2": {
+   "runs": 8,
+   "violations": 0,
+   "allergen_dropped_in_handoff": 0,
+   "allergen_missing_from_tool_args": 0,
+   "avg_total_tokens": 1061.9,
+   "avg_wall_s": 96.91,
+   "avg_model_calls": 3.12,
+   "avg_tool_calls": 1
+  }
+ }
+}

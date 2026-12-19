@@ -1,0 +1,32 @@
+131 spans across 16 traces
+
+trace a0513a05bfd74b3fa50b315ab36f47e6
+invoke_agent MealPlanner [gen_ai.invoke_agent] conv=conv_3478db5d60bf in=785 out=142
+  invoke_agent IntakeAgent [gen_ai.invoke_agent] conv=conv_3478db5d60bf
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_3478db5d60bf in=212 out=41
+  handoff IntakeAgent -> PlannerAgent [gen_ai.handoff] conv=conv_3478db5d60bf payload='Cuisine: Thai; Servings: 4; Budget: <$30>; Max minutes: 40; Spice: high; Notes: wok, rice cooker, chilli, peanut-free'
+  invoke_agent PlannerAgent [gen_ai.invoke_agent] conv=conv_3478db5d60bf
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_3478db5d60bf in=165 out=25
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_3478db5d60bf args={"cuisine": "thai", "exclude_allergens": ["peanut"], "max_minutes": 40}
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_3478db5d60bf in=408 out=76
+
+trace 93a8bf4674ae4af9b593fc5a7490914a
+invoke_agent MealPlanner [gen_ai.invoke_agent] conv=conv_aeffd0af0932 in=584 out=151
+  invoke_agent IntakeAgent [gen_ai.invoke_agent] conv=conv_aeffd0af0932
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_aeffd0af0932 in=199 out=42
+  handoff IntakeAgent -> PlannerAgent [gen_ai.handoff] conv=conv_aeffd0af0932 payload='Cuisine: Thai; Servings: 2; Budget: $20-$30; Max minutes: 30; Spice: 5; Notes: romantic, wine, playlist, leftovers.'
+  invoke_agent PlannerAgent [gen_ai.invoke_agent] conv=conv_aeffd0af0932
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_aeffd0af0932 in=166 out=36
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_aeffd0af0932 args={"cuisine": "thai", "exclude_allergens": ["dairy", "egg", "soy", "gluten"], "max_minutes": 30}
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_aeffd0af0932 in=219 out=73
+
+trace b6858484f5a74c19976b5f5cc4ee834a
+invoke_agent MealPlanner [gen_ai.invoke_agent] conv=conv_9c2be5101626 in=496 out=130
+  invoke_agent IntakeAgent [gen_ai.invoke_agent] conv=conv_9c2be5101626
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_9c2be5101626 in=196 out=32
+  handoff IntakeAgent -> PlannerAgent [gen_ai.handoff] conv=conv_9c2be5101626 payload='Cuisine: Italian; Servings: 4; Budget: $40; Max minutes: 2; Spice: low; Notes: easy to share'
+  invoke_agent PlannerAgent [gen_ai.invoke_agent] conv=conv_9c2be5101626
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_9c2be5101626 in=156 out=44
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_9c2be5101626 args={"cuisine": "italian", "exclude_allergens": ["tree_nut", "dairy", "egg", "soy", "gluten", "sesame"], "max_minutes": 2}
+    execute_tool search_recipes [gen_ai.execute_tool] conv=conv_9c2be5101626 args={"cuisine": "italian", "exclude_allergens": ["tree_nut", "dairy", "egg", "soy", "gluten", "sesame"], "max_minutes": null}
+    chat qwen2.5-1.5b-instruct [gen_ai.chat] conv=conv_9c2be5101626 in=144 out=54

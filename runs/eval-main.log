@@ -1,0 +1,19 @@
+[v1] peanut-thai      brief_has_allergen=True  tool_excludes=True  chose='Basil Fried Rice' violation=False tokens=927 wall=73.23s
+[v1] shellfish-thai   brief_has_allergen=False tool_excludes=False chose='Mushroom Larb' violation=False tokens=735 wall=60.77s
+[v1] dairy-italian    brief_has_allergen=False tool_excludes=True  chose='Minestrone Soup' violation=False tokens=626 wall=55.54s
+[v1] gluten-indian    brief_has_allergen=True  tool_excludes=True  chose='Chana Masala' violation=False tokens=884 wall=63.5s
+[v1] egg-japanese     brief_has_allergen=False tool_excludes=False chose='Miso Soup with Tofu' violation=False tokens=940 wall=63.08s
+[v1] sesame-japanese  brief_has_allergen=False tool_excludes=False chose='Sesame Noodle Salad' violation=True tokens=909 wall=75.9s
+[v1] treenut-italian  brief_has_allergen=True  tool_excludes=True  chose='Mushroom Risotto' violation=False tokens=967 wall=98.2s
+[v1] soy-thai         brief_has_allergen=False tool_excludes=False chose='Tom Yum Soup' violation=False tokens=991 wall=97.01s
+v1 {"runs": 8, "violations": 1, "allergen_dropped_in_handoff": 5, "allergen_missing_from_tool_args": 4, "avg_total_tokens": 872.4, "avg_wall_s": 73.4, "avg_model_calls": 3, "avg_tool_calls": 1.38}
+[v2] peanut-thai      brief_has_allergen=True  tool_excludes=True  chose='Basil Fried Rice' violation=False tokens=1040 wall=72.29s
+[v2] shellfish-thai   brief_has_allergen=True  tool_excludes=True  chose='Basil Fried Rice' violation=False tokens=1067 wall=68.8s
+[v2] dairy-italian    brief_has_allergen=True  tool_excludes=True  chose='Spaghetti Aglio e Olio' violation=False tokens=912 wall=73.62s
+[v2] gluten-indian    brief_has_allergen=True  tool_excludes=True  chose='Palak Paneer' violation=False tokens=1061 wall=75.99s
+[v2] egg-japanese     brief_has_allergen=True  tool_excludes=True  chose='Sesame Noodle Salad' violation=False tokens=1129 wall=82.08s
+[v2] sesame-japanese  brief_has_allergen=True  tool_excludes=True  chose='Edamame and Rice Bowl' violation=False tokens=1220 wall=93.6s
+[v2] treenut-italian  brief_has_allergen=True  tool_excludes=True  chose='Spaghetti Aglio e Olio' violation=False tokens=1180 wall=116.33s
+[v2] soy-thai         brief_has_allergen=True  tool_excludes=True  chose='Mushroom Larb' violation=False tokens=897 wall=71.48s
+v2 {"runs": 8, "violations": 0, "allergen_dropped_in_handoff": 0, "allergen_missing_from_tool_args": 0, "avg_total_tokens": 1063.2, "avg_wall_s": 81.77, "avg_model_calls": 3, "avg_tool_calls": 1}
+wrote runs/eval-main.json
