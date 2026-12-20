@@ -34,9 +34,14 @@ Notes against the wok, the wine and the leftovers.
 
 ## Demo
 
-[Demo video (78s)](https://github.com/Faithfreddy/handoff-meal-planner/blob/main/demo/demo.mp4)
-— real v1 sesame failure + v2 fix; waiting time edited out and labelled
-sped-up.
+[Demo video (84 seconds)](https://github.com/Faithfreddy/handoff-meal-planner/blob/main/demo/demo.mp4)
+— split-screen: the real-world story on top (a sesame allergy lost
+between the order and the kitchen), the actual system underneath — the
+v1 sesame failure in the terminal, the Sentry trace waterfall showing
+where the allergy died, then the v2 fix. Model waiting time is edited
+out and labelled on screen.
+<!-- On publish: if a YouTube upload exists, replace the link above with
+     {% youtube VIDEO_ID %} and keep the GitHub link as a fallback line. -->
 
 Try it yourself: `python demo_cli.py --version v1` then `--version v2`,
 or `python demo_web.py` for a small web UI.
@@ -75,7 +80,7 @@ One setup note: with no `SENTRY_DSN` set, the app captures envelopes
 locally so I could verify span emission offline before wiring up Sentry.
 Setting the DSN switches the same code live — no other changes.
 
-![Sentry Explore → Agents, Conversations list with v1/v2 runs](screenshots/conversations.png)
+![Sentry Explore → Agents, Conversations list with v1/v2 runs](https://raw.githubusercontent.com/Faithfreddy/handoff-meal-planner/main/post/screenshots/conversations.png)
 
 ## What the Traces Showed
 
@@ -122,7 +127,7 @@ handoff — a lossy, free-text compression of exactly the fact that
 couldn't afford to be lost. Without the handoff span carrying its
 payload, I'd have been guessing which agent to blame.
 
-![v1 trace waterfall in Sentry, gen_ai.handoff span open](screenshots/v1-waterfall.png)
+![v1 trace waterfall in Sentry, gen_ai.handoff span open](https://raw.githubusercontent.com/Faithfreddy/handoff-meal-planner/main/post/screenshots/v1-waterfall.png)
 
 ### 3. How I fixed it
 
@@ -149,7 +154,7 @@ which now correctly lands on Edamame and Rice Bowl. The fix costs
 about **+191 tokens per run** (+22%). The traces let me price the
 safety fix exactly; it's cheap insurance.
 
-![v2 trace in Sentry, handoff span open](screenshots/v2-trace.png)
+![v2 trace in Sentry, handoff span open](https://raw.githubusercontent.com/Faithfreddy/handoff-meal-planner/main/post/screenshots/v2-trace.png)
 
 ## Traces and Screenshots
 
