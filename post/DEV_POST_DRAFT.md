@@ -2,6 +2,7 @@
 title: "My two-agent meal planner lost the allergy in the handoff. Sentry traces showed me exactly where."
 published: false
 tags: devchallenge, sentrychallenge
+cover_image: https://raw.githubusercontent.com/Faithfreddy/handoff-meal-planner/main/post/cover.png
 ---
 
 *This is a submission for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-2026-12-02)*
@@ -34,14 +35,14 @@ Notes against the wok, the wine and the leftovers.
 
 ## Demo
 
-[Demo video (84 seconds)](https://github.com/Faithfreddy/handoff-meal-planner/blob/main/demo/demo.mp4)
-— split-screen: the real-world story on top (a sesame allergy lost
-between the order and the kitchen), the actual system underneath — the
-v1 sesame failure in the terminal, the Sentry trace waterfall showing
-where the allergy died, then the v2 fix. Model waiting time is edited
-out and labelled on screen.
-<!-- On publish: if a YouTube upload exists, replace the link above with
-     {% youtube VIDEO_ID %} and keep the GitHub link as a fallback line. -->
+{% youtube UxtxggOtgI4 %}
+
+84 seconds, split-screen: the real-world story on top (a sesame allergy
+lost between the order and the kitchen), the actual system underneath —
+the v1 sesame failure in the terminal, the Sentry trace waterfall
+showing where the allergy died, then the v2 fix. Model waiting time is
+edited out and labelled on screen.
+([MP4 on GitHub](https://github.com/Faithfreddy/handoff-meal-planner/blob/main/demo/demo.mp4) if the embed doesn't load.)
 
 Try it yourself: `python demo_cli.py --version v1` then `--version v2`,
 or `python demo_web.py` for a small web UI.
